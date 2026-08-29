@@ -1,0 +1,21 @@
+name: My First CI
+
+on:
+  push:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    
+    steps: 
+      - name: Hello     
+        run: echo "Hello from GitHub Actions"
+
+      - name: Show system
+        run: uname -a
+
+      - name: Show current user
+        run: whoami
+      
+      - name: Show directory
+        run: pwd
